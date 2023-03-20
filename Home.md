@@ -1,5 +1,3 @@
-Welcome to the react-native-select wiki!
-
 
 ```js
 /* eslint-disable react-native/no-inline-styles */
