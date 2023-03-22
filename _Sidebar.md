@@ -8,4 +8,5 @@
 [example]: https://github.com/azeezat/react-native-select/wiki/Examples
 
 # Contributing
-[Guide][https://github.com/azeezat/react-native-select/blob/main/CONTRIBUTING.md]
+[Guide]:[guide]
+[guide]:https://github.com/azeezat/react-native-select/blob/main/CONTRIBUTING.md
