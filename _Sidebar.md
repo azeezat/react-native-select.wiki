@@ -4,7 +4,7 @@
 * [Examples][example]
 
 # Contributing
-* [Guide]:[guide]
+* [Guide][guide]
 
 [home]: https://github.com/azeezat/react-native-select/wiki/Home
 [getting-started]: https://github.com/azeezat/react-native-select#readme
