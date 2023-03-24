@@ -3,11 +3,10 @@ A fully customizable dropdown selection package for react-native android and iOS
 
 https://user-images.githubusercontent.com/9849221/226240418-efa4fe9f-4055-4c03-888e-8b7093adcd63.mov
 
+
 # iOS
 | | | |
 |:-------------------------:|:-------------------------:|:-------------------------:|
-|<img width="1604" alt="screen shot 2017-08-07 at 12 18 15 pm" src="
-<img width="529" alt="Screenshot 2023-03-23 at 5 00 11 PM" src="https://user-images.githubusercontent.com/9849221/227390726-4e374822-fa33-4f3d-8016-e5404a1cde10.png">
-"> |  <img width="1604" alt="screen shot 2017-08-07 at 12 18 15 pm" src="">|<img width="1604" alt="screen shot 2017-08-07 at 12 18 15 pm" src="">|
-|<img width="1604" alt="screen shot 2017-08-07 at 12 18 15 pm" src="">  |  <img width="1604" alt="screen shot 2017-08-07 at 12 18 15 pm" src="">|<img width="1604" alt="screen shot 2017-08-07 at 12 18 15 pm" src="">|§
+|<img width="529" alt="Screenshot 2023-03-23 at 5 00 19 PM" src="https://user-images.githubusercontent.com/9849221/227391036-44b5e935-bc5e-48d6-a3a9-7a285a4879fd.png"> | <img width="529" alt="Screenshot 2023-03-23 at 5 00 29 PM" src="https://user-images.githubusercontent.com/9849221/227391040-45772980-e51c-4ebf-aabf-30886ff06e7c.png"> | <img width="529" alt="Screenshot 2023-03-23 at 5 00 35 PM" src="https://user-images.githubusercontent.com/9849221/227391043-9e5fe1aa-86aa-438c-9e84-8c38975d3d57.png">|
 
+|<img width="529" alt="Screenshot 2023-03-23 at 5 00 44 PM" src="https://user-images.githubusercontent.com/9849221/227391044-6be0f3ca-08f1-4539-bc54-6b0a6e942485.png">|
