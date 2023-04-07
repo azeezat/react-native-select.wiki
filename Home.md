@@ -1,8 +1,7 @@
-
 A fully customizable dropdown selection package for react-native android and iOS with multiple select and search capabilities.
 
 # Video Demo
-https://user-images.githubusercontent.com/9849221/226240418-efa4fe9f-4055-4c03-888e-8b7093adcd63.mov
+https://user-images.githubusercontent.com/9849221/230516294-a1aca5a7-65f5-4d9c-9b7f-a057807cf35f.mov
 
 # iOS
 | | | |
