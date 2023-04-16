@@ -15,11 +15,11 @@ export default function App() {
     <SafeAreaView>
       <ScrollView>
         <View style={styles.container}>
-          <DropdownSelect
+         <DropdownSelect
             label="Country"
             placeholder="Select multiple options..."
             options={[
-              { name: 'Albania', code: 'AL' },
+              { name: 'Nigeria', code: 'NG' },
               { name: 'Åland Islands', code: 'AX' },
               { name: 'Algeria', code: 'DZ' },
               { name: 'American Samoa', code: 'AS' },
@@ -112,6 +112,11 @@ export default function App() {
             optionValue={'value'}
             selectedValue={item}
             onValueChange={(itemValue: any) => setItem(itemValue)}
+            placeholderStyle={{
+              color: 'purple',
+              fontSize: 15,
+              fontWeight: '500',
+            }}
             labelStyle={{ color: 'teal', fontSize: 15, fontWeight: '500' }}
             dropdownHelperTextStyle={{
               color: 'green',
@@ -120,7 +125,7 @@ export default function App() {
             modalBackgroundStyle={{
               backgroundColor: 'rgba(196, 198, 246, 0.5)',
             }}
-            helperText="This is an helper text"
+            helperText="The placeholder has been styled"
             checkboxSize={20}
             checkboxStyle={{
               backgroundColor: 'purple',
@@ -128,6 +133,43 @@ export default function App() {
               padding: 10,
             }}
             checkboxLabelStyle={{ color: 'red', fontSize: 30 }}
+          />
+
+          <DropdownSelect
+            label="Customized components in list"
+            placeholder="Select multiple options..."
+            options={countries.slice(0, 3)}
+            optionLabel={'name'}
+            optionValue={'code'}
+            selectedValue={country}
+            onValueChange={(itemValue: any) => setCountry(itemValue)}
+            isMultiple
+            primaryColor={'orange'}
+            listHeaderComponent={
+              <View style={styles.customComponentContainer}>
+                <Text style={styles.text}>
+                  💡 You can add any component to the top of this list
+                </Text>
+                <View style={styles.fixToText}>
+                  <Button
+                    title="Left button"
+                    onPress={() => Alert.alert('Left button pressed')}
+                    color="#007AFF"
+                  />
+                  <Button
+                    title="Right button"
+                    onPress={() => Alert.alert('Right button pressed')}
+                  />
+                </View>
+              </View>
+            }
+            listFooterComponent={
+              <View style={styles.customComponentContainer}>
+                <Text>
+                  You can add any component to the bottom of this list
+                </Text>
+              </View>
+            }
           />
         </View>
       </ScrollView>
