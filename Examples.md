@@ -1,3 +1,4 @@
+```js
 /* eslint-disable react-native/no-inline-styles */
 import React, { useEffect, useState } from 'react';
 import {
@@ -309,3 +310,5 @@ const styles = StyleSheet.create({
     height: 20,
   },
 });
+
+```
