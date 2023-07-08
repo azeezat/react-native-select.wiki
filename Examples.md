@@ -20,12 +20,9 @@ export default function App() {
   const [currency, setCurrency] = useState<any>('');
   const [meals, setMeals] = useState<any>('');
   const [item, setItem] = useState<any>('');
-  const [menu, setMenu] = useState<any>('');
-  console.log(menu, country, gender, currency, meals);
 
   useEffect(() => {
     setCountry(['NG']);
-    setMenu(['F']);
   }, []);
 
   return (
@@ -107,6 +104,7 @@ export default function App() {
               backgroundColor: 'rgba(196, 198, 246, 0.5)',
             }}
             helperText="Some items in this list are disabled"
+            checkboxSize={20}
             isMultiple
           />
 
@@ -131,9 +129,11 @@ export default function App() {
             label="This label has been styled"
             placeholder="Select an item..."
             options={[
-              { label: 'Customized Item 1', value: '1' },
-              { label: 'Customized Item 2', value: '2' },
+              { name: 'Customized Item 1', value: '1' },
+              { name: 'Customized Item 2', value: '2' },
             ]}
+            optionLabel={'name'}
+            optionValue={'value'}
             selectedValue={item}
             onValueChange={(itemValue: any) => setItem(itemValue)}
             placeholderStyle={{
@@ -150,16 +150,14 @@ export default function App() {
               backgroundColor: 'rgba(196, 198, 246, 0.5)',
             }}
             helperText="The placeholder has been styled"
-            checkboxComponentStyles={{
-              checkboxSize: 20,
-              checkboxStyle: {
-                backgroundColor: 'purple',
-                borderRadius: 30, // To get a circle - add the checkboxSize and the padding size
-                padding: 10,
-                borderColor: 'red',
-              },
-              checkboxLabelStyle: { color: 'red', fontSize: 20 },
+            checkboxSize={20}
+            checkboxStyle={{
+              backgroundColor: 'purple',
+              borderRadius: 30, // To get a circle - add the checkboxSize and the padding size
+              padding: 10,
+              borderColor: 'blue',
             }}
+            checkboxLabelStyle={{ color: 'red', fontSize: 30 }}
           />
 
           <DropdownSelect
@@ -214,70 +212,10 @@ export default function App() {
               padding: 10,
               backgroundColor: 'cyan',
             }}
-            modalProps={{
-              // supportedOrientations: ['landscape-left', 'landscape-right'],
-              transparent: false,
-            }}
-            listComponentStyles={{
-              listEmptyComponentStyle: {
-                color: 'white',
-              },
-              itemSeparatorStyle: {
-                opacity: 0,
-                borderColor: 'white',
-                borderWidth: 2,
-                backgroundColor: 'cyan',
-              },
-              sectionHeaderStyle: {
-                padding: 10,
-                backgroundColor: 'cyan',
-              },
-            }}
-          />
-
-          <DropdownSelect
-            label="Menu"
-            placeholder="Select multiple dishes..."
-            options={[
-              {
-                title: 'Main dishes',
-                data: [
-                  { label: 'Pizza', value: 'A' },
-                  { label: 'Burger', value: 'B' },
-                  { label: 'Risotto', value: 'C' },
-                ],
-              },
-              {
-                title: 'Sides',
-                data: [
-                  { label: 'Ice cream', value: 'D' },
-                  { label: 'Cheesecake', value: 'E' },
-                ],
-              },
-              {
-                title: 'Drinks',
-                data: [
-                  { label: 'Water', value: 'F' },
-                  { label: 'Coke', value: 'G' },
-                  { label: 'Juice', value: 'H' },
-                ],
-              },
-            ]}
-            // optionLabel={'label'}
-            // optionValue={'value'}
-            selectedValue={menu}
-            onValueChange={(itemValue: any) => setMenu(itemValue)}
-            isMultiple
-            isSearchable
-            primaryColor={'deepskyblue'}
-            listComponentStyles={{
-              sectionHeaderStyle: {
-                padding: 10,
-                backgroundColor: 'green',
-                color: 'white',
-                width: '30%',
-              },
-            }}
+            // modalProps={{
+            //   supportedOrientations: ['landscape-left', 'landscape-right'],
+            //   transparent: false,
+            // }}
           />
         </View>
       </ScrollView>
@@ -310,5 +248,4 @@ const styles = StyleSheet.create({
     height: 20,
   },
 });
-
 ```
