@@ -10,5 +10,5 @@
 [home]: https://github.com/azeezat/react-native-select/wiki/Home
 [getting-started]: https://github.com/azeezat/react-native-select#readme
 [example-functional-component]: https://github.com/azeezat/react-native-select/wiki/Examples
-[example-class-component]: https://github.com/azeezat/react-native-select/wiki/Class-component
+[example-class-component]: https://github.com/azeezat/react-native-select/wiki/example-class-component
 [guide]:https://github.com/azeezat/react-native-select/blob/main/CONTRIBUTING.md
