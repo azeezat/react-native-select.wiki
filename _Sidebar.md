@@ -1,8 +1,8 @@
 # Documentation
 * [Home][home]
 * [Getting started][getting-started]
-* [Example: Functional Component][example-functional-component]
-* [Example: Class Component][example-class-component]
+* [Example: Functional Component][Example Functional Component]
+* [Example: Class Component][Example Class Component]
 
 # Contributing
 * [Guide][guide]
