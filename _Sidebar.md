@@ -2,7 +2,7 @@
 * [Home][home]
 * [Getting started][getting-started]
 * [Example: Functional Component][example]
-* [Example Class Component][-Class-component]
+* [Example: Class Component][Class-component]
 
 # Contributing
 * [Guide][guide]
