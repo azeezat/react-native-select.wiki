@@ -1,13 +1,14 @@
 # Documentation
 * [Home][home]
 * [Getting started][getting-started]
-* [Example: Functional Component][example]
-* [Example: Class Component][Class-component]
+* [Example: Functional Component][example-functional-component]
+* [Example: Class Component][example-class-component]
 
 # Contributing
 * [Guide][guide]
 
 [home]: https://github.com/azeezat/react-native-select/wiki/Home
 [getting-started]: https://github.com/azeezat/react-native-select#readme
-[example]: https://github.com/azeezat/react-native-select/wiki/Examples
+[example-functional-component]: https://github.com/azeezat/react-native-select/wiki/Examples
+[example-class-component]: https://github.com/azeezat/react-native-select/wiki/Class-component
 [guide]:https://github.com/azeezat/react-native-select/blob/main/CONTRIBUTING.md
