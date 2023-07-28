@@ -1,1 +1,1 @@
-## Look is consistent across devices
+# Proudly Built with ❤️ for the React Community
