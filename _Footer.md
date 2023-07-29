@@ -1,1 +1,1 @@
-# Proudly Built with ❤️ for the React Community
+# Built with ❤️ for the React Community
