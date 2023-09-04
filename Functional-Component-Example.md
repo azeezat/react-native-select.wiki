@@ -133,6 +133,10 @@ export default function App() {
               },
               checkboxLabelStyle: { color: 'green', fontSize: 20 },
             }}
+            listControls={{
+              selectAllText: 'Select all that applies',
+              unselectAllText: 'Remove all',
+            }}
           />
 
           <DropdownSelect
@@ -251,6 +255,12 @@ export default function App() {
                 padding: 10,
                 backgroundColor: 'cyan',
               },
+            }}
+            listControls={{
+              selectAllText: 'Choose everything',
+              unselectAllText: 'Remove everything',
+              selectAllCallback: () => Alert.alert('You selected everything'),
+              unselectAllCallback: () => Alert.alert('You removed everything'),
             }}
           />
 
