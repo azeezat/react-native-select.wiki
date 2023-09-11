@@ -91,6 +91,27 @@ export default function App() {
               )
             }
             dropdownIconStyle={users && { top: 20, right: 15 }}
+            searchControls={{
+              textInputStyle: {
+                color: 'blue',
+                fontWeight: '500',
+                minHeight: 10,
+                paddingVertical: 10,
+                paddingHorizontal: 5,
+                width: '70%',
+                textAlign: 'center',
+                backgroundColor: 'pink',
+              },
+              textInputContainerStyle: {
+                flex: 1,
+                justifyContent: 'center',
+                alignItems: 'center',
+              },
+              textInputProps: {
+                placeholder: 'Search anything here',
+                placeholderTextColor: 'white',
+              },
+            }}
           />
 
           <DropdownSelect
@@ -261,6 +282,7 @@ export default function App() {
               unselectAllText: 'Remove everything',
               selectAllCallback: () => Alert.alert('You selected everything'),
               unselectAllCallback: () => Alert.alert('You removed everything'),
+              emptyListMessage: 'No record found',
             }}
           />
 
@@ -367,5 +389,4 @@ const styles = StyleSheet.create({
     borderColor: 'white',
   },
 });
-
 ```
